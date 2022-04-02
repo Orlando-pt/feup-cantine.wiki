@@ -13,7 +13,6 @@
 
 ### (Main) Backend Pipeline
 
-[![Pipeline Status](https://gitlab.com/feup-tbs/gitlabquestforsofteng/les2122_team_b/feup-cantine/badges/main/pipeline.svg)](https://gitlab.com/feup-tbs/gitlabquestforsofteng/les2122_team_b/feup-cantine)
 
 **Backend API (Swagger documentation)**
 
@@ -31,7 +30,6 @@ The Swagger documentation can be found at [link](https://feup-food.herokuapp.com
 
 ### (Main) Restaurant/Admin Frontend Pipeline
 
-[![Pipeline Status](https://gitlab.com/feup-tbs/gitlabquestforsofteng/les2122_team_b/feup-cantine-backoffice/badges/master/pipeline.svg)](https://gitlab.com/feup-tbs/gitlabquestforsofteng/les2122_team_b/feup-cantine-backoffice)
 
 **Location of the main tests**
 - Acceptance tests with selenium
@@ -41,7 +39,6 @@ The Swagger documentation can be found at [link](https://feup-food.herokuapp.com
 
 ### (Main) Client Frontend Pipeline:
 
-[![Pipeline Status](https://gitlab.com/feup-tbs/gitlabquestforsofteng/les2122_team_b/feup-cantine-client/badges/master/pipeline.svg)](https://gitlab.com/feup-tbs/gitlabquestforsofteng/les2122_team_b/feup-cantine-client)
 
 **Location of the main tests**
 - Acceptance tests with selenium
