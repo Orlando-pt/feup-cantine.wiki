@@ -1,0 +1,7 @@
+- Issue #11 (missing front-end) -> weight: 4 (done)
+- Issue #27 (missing front-end) -> weight: 4 (done)
+- Issue #28 (missing front-end) -> weight: 2 (done)
+- Issue #5 -> weight: 8 (done)
+- Issue #3 -> weight: 5 (done)
+- Issue #17 -> weight: 5 (done)
+- Issue #30 -> weight: 3 (done)

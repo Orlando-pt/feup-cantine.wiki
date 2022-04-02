@@ -1,0 +1,4 @@
+- Class Diagrams
+  - [Restaurant](https://gitlab.com/feup-tbs/gitlabquestforsofteng/les2122_team_b/feup-cantine/-/wikis/Class-Diagram-FEUPFood-Restaurant)
+  - [User](https://gitlab.com/feup-tbs/gitlabquestforsofteng/les2122_team_b/feup-cantine/-/wikis/Class-Diagram-FEUPFood-User)
+  - [Reservations](https://gitlab.com/feup-tbs/gitlabquestforsofteng/les2122_team_b/feup-cantine/-/wikis/Class-Diagram-FEUPFood-Reservation)
